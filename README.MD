@@ -32,7 +32,7 @@ Berbeda dengan RAG sederhana, sistem ini dibangun untuk **akurasi tinggi** dan *
 
 ### Installation
 1.  Clone repository:
-  ```bash
+    ```bash
     git clone [https://github.com/aarizkiyans/Mustika-Rasa-AI-Advanced-RAG.git](https://github.com/aarizkiyans/Mustika-Rasa-AI-Advanced-RAG.git)
     ```
 2.  Install dependencies:
@@ -40,7 +40,7 @@ Berbeda dengan RAG sederhana, sistem ini dibangun untuk **akurasi tinggi** dan *
     pip install -r requirements.txt
     ```
 3.  Setup Environment Variable:
-    * Masukkan URL database PostgreSQL kamu.
+    * Masukkan URL database PostgreSQL
 4.  Jalankan Notebook `Retrieval-Augmented-Generation.ipynb`.
 
 ## Example
