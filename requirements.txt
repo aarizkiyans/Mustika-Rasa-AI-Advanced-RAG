@@ -1,0 +1,9 @@
+langchain
+langchain-community
+langchain-ollama
+langchain-postgres
+langchain-huggingface
+psycopg2-binary
+sentence-transformers
+rank_bm25
+markdown

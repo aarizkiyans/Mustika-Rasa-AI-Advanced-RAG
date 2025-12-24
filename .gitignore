@@ -1,0 +1,21 @@
+# --- Jupyter Notebook Stuff ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- Python Cache & Compiled Files ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- System Files (Sampah OS) ---
+.DS_Store
+Thumbs.db
+
+# --- Virtual Environments (Kalau ada folder env lokal) ---
+env/
+venv/
+.env
+
+# --- IDE Settings (VS Code / Pycharm) ---
+.vscode/
+.idea/
